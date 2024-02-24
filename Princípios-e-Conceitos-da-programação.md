@@ -6,7 +6,7 @@ A Programação Orientada a Objetos é um paradigma de programação que se base
 
 ## Conceitos Fundamentais da POO
 
-*1. Objetos e Classes*
+1. Objetos e Classes
 Classe: É um modelo que define os atributos e métodos comuns a um grupo de objetos.
 Objeto: É uma instância específica de uma classe, com valores específicos para seus atributos.
 
