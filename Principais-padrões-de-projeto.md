@@ -1,0 +1,1 @@
+# Principais padrões de projeto
