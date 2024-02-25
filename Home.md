@@ -1,6 +1,3 @@
-
-![image](https://github.com/stanleydevbr/stanleydevbr/assets/72464592/5e882cc4-c501-4baa-b5ef-aab5e0ec7754)
-
 # Bem-vindo à Nossa Página StanleyDevBr!
 Nossa página wiki é um recurso valioso para entusiastas da programação de todos os níveis de habilidade. Aqui, você encontrará uma riqueza de informações sobre uma variedade de tópicos relacionados à programação em geral. Desde conceitos fundamentais até técnicas avançadas, estamos empenhados em fornecer conteúdo útil e educacional para ajudá-lo a expandir seu conhecimento e aprimorar suas habilidades de programação.
 
